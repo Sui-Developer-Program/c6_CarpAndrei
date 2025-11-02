@@ -1,0 +1,4 @@
+sui client ptb --gas-budget 50000000 --move-call 0x7b70dff7e655861a6954278aa2e62efce5b4ae2e7b1747ce801a9f701dc9827a::guestbook::create_message '"Hello from PTB!"' --assign msg --move-call 0x7b70dff7e655861a6954278aa2e62efce5b4ae2e7b1747ce801a9f701dc9827a::guestbook::post_message @0x0d8a9bd9343be99df66f0e71f60e2126cf21e597244e6fe3d36fed07a01baf16 msg
+
+Prima adresa/ A doua adresa: Adresa "PackageID"
+A treia adresa: Adresa guestbook-ului "ObjectID"
